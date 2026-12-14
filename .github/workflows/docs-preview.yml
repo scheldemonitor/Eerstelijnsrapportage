@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - feature/2025
+      - '2026'
       - '2025'
       - '2024'
       # Add more year branches as you create them:
